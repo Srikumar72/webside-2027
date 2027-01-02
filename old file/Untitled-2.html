@@ -1,0 +1,667 @@
+
+<title>Shree Krishna Electronics | Electronics Repair Service & installation</title>
+
+<style>
+*{
+    margin:10;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:arial, sans-serif;
+    background:#080816;
+    color:lch(92.32% 2.08 100.08);
+    overflow-x:hidden;
+}
+
+/* HEADER */
+header{
+    position:fixed;
+    top:5;
+    left:0;
+    width:100%;
+    height:45px;
+    background:rgba(32, 160, 45, 0.75);
+    backdrop-filter:blur(12px);
+    display:flex;
+    align-items:center;
+    z-index:1000;
+    box-shadow:0 5px 25px rgba(36, 18, 202, 0.5);
+}
+
+/* LEFT LOGO */
+.logo{
+    width:630px;
+    display:flex;
+    align-items:center;
+    padding-left:20px;
+}
+
+.logo img{
+    width:100px;
+    height:80px;
+    object-fit:contain;
+    border-radius:30%;
+    margin-right:10px;
+}
+
+.logo h2{
+    font-size:32px;
+}
+
+/* NAVIGATION */
+nav{
+    margin-left:auto;
+    margin-right:45px;
+}
+
+nav a{
+    color:rgb(255, 255, 255);
+    text-decoration:none;
+    margin:0 12px;
+    font-weight:bold;
+    transition:.5s;
+}
+
+nav a:hover{
+    color:#0bc4d4;
+}
+
+/* HERO */
+.hero{
+    min-height:60vh;
+    padding-top:15px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    background:
+    linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.75)),
+    url("https://drive.google.com/thumbnail?id=1V0qCWldMe2d4Ozh5C8KgAH4rae4NLk7m&sz=w2000");
+    background-size:cover;
+    background-position:top;
+}
+
+.hero h1{
+    font-size:60px;
+    text-shadow:0 0 25px #eeff00;
+}
+
+.hero p{
+    font-size:25px;
+    margin:15px;
+    color:#ddd;
+}
+
+.btn{
+    display:inline-block;
+    padding:10px 25px;
+    margin:10px;
+    border-radius:10px;
+    background:#00cfff;
+    color:#001816;
+    text-decoration:none;
+    font-weight:bold;
+    transition:.2s;
+}
+
+.btn:hover{
+    transform:scale(1.08);
+    box-shadow:0 0 25px #00eaff;
+}
+
+
+/* 3D DISPLAY */
+.slider-section{
+    padding:30px 30px;
+    text-align:center;
+    background:transparent
+}
+
+.slider-section h2{
+    font-size:45px;
+    margin-bottom:50px;
+}
+
+.scene{
+    width:80px;
+    height:80px;
+    margin:auto;
+    perspective:1000px;
+}
+
+.carousel{
+    width:150%;
+    height:150%;
+    position:relative;
+    transform-style:preserve-3d;
+    animation:rotate 25s linear infinite;
+}
+
+.carousel:hover{
+    animation-play-state:paused;
+}
+
+.card{
+    position:absolute;
+    width:120px;
+    height:120px;
+    left:30px;
+    top:30px;
+    border-radius:20px;
+    overflow:hidden;
+    border:2px solid #00eaff;
+    box-shadow:0 0 25px rgba(0,234,255,.4);
+    background:#111111de;
+}
+
+.card img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.card:nth-child(1){transform:rotateY(0deg) translateZ(300px);}
+.card:nth-child(2){transform:rotateY(36deg) translateZ(300px);}
+.card:nth-child(3){transform:rotateY(72deg) translateZ(300px);}
+.card:nth-child(4){transform:rotateY(108deg) translateZ(300px);}
+.card:nth-child(5){transform:rotateY(144deg) translateZ(300px);}
+.card:nth-child(6){transform:rotateY(180deg) translateZ(300px);}
+.card:nth-child(7){transform:rotateY(216deg) translateZ(300px);}
+.card:nth-child(8){transform:rotateY(252deg) translateZ(300px);}
+.card:nth-child(9){transform:rotateY(288deg) translateZ(300px);}
+.card:nth-child(10){transform:rotateY(324deg) translateZ(300px);}
+
+@keyframes rotate{
+    from{
+        transform:rotateY(0deg);
+    }
+    to{
+        transform:rotateY(360deg);
+    }
+}
+
+/* SERVICES */
+.services{
+    padding:100px 5%;
+    text-align:center;
+}
+
+.services h2{
+    font-size:38px;
+    margin-bottom:40px;
+}
+
+.service-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+    gap:25px;
+}
+
+.service{
+    background:linear-gradient(145deg,#12182a,#080b15);
+    border:1px solid #26334f;
+    border-radius:18px;
+    overflow:hidden;
+    transition:.4s;
+    box-shadow:0 10px 25px rgba(0,0,0,.4);
+}
+
+.service:hover{
+    transform:translateY(-12px) rotateX(3deg);
+    box-shadow:0 0 30px rgba(0,234,255,.3);
+}
+
+.service img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+}
+
+.service-content{
+    padding:20px;
+}
+
+.service h3{
+    margin-bottom:10px;
+    color:#00eaff;
+}
+
+.service p{
+    color:#ccc;
+    min-height:50px;
+}
+
+/* ABOUT */
+
+
+.about{
+    padding:60px 10%;
+    text-align:center;
+    background:#021653;
+}
+
+.about h2{
+    font-size:40px;
+    margin-bottom:20px;
+}
+
+.about p{
+    max-width:950px;
+    margin:auto;
+    line-height:1.8;
+    color:#ccc;
+}
+
+/* TWO CONTACT PERSONS: edit names and phone numbers below */
+.contact{padding:80px 5%; text-align:center; background:#0c1120;}
+.contact h2{font-size:40; margin-bottom:5px;}
+.contact p{margin:15px; color:#ddd;}
+.contact-grid{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:24px; margin:30px auto; max-width:1000px;}
+.contact-person{padding:24px; border:1px solid #26334f; border-radius:16px; background:#12182a;}
+.contact-person:first-child{text-align:left;}
+.contact-person:last-child{text-align:right;}
+.contact-person h3{color:#00eaff; margin-bottom:12px;}
+.contact-person a{color:#00eaff;}
+@media(max-width:600px){.contact-grid{grid-template-columns:1fr;} .contact-person:last-child{text-align:left;}}
+
+/* WHATSAPP */
+.whatsapp{
+    position:fixed;
+    right:40px;
+    bottom:20px;
+    background:#25D366;
+    color:white;
+    width:60px;
+    height:60px;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-decoration:none;
+    font-size:27px;
+    z-index:2000;
+    box-shadow:0 0 20px rgba(37,211,102,.7);
+}
+
+/* FOOTER */
+footer{
+    background:#05070d;
+    text-align:center;
+    padding:25px;
+    color:#aaa;
+}
+
+/* MOBILE */
+@media(max-width:700px){
+
+    header{
+        height:auto;
+        padding:10px;
+        flex-direction:column;
+    }
+
+    .logo{
+        width:100%;
+        justify-content:center;
+        padding:0;
+        margin-bottom:8px;
+    }
+
+    nav{
+        margin:0;
+        display:flex;
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    nav a{
+        font-size:13px;
+        margin:5px;
+    }
+
+    .hero h1{
+        font-size:32px;
+    }
+
+    .hero p{
+        font-size:16px;
+    }
+
+    .scene{
+        transform:scale(.65);
+        margin-top:-35px;
+        margin-bottom:-35px;
+    }
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+
+<div class="logo">
+
+<!-- CHANGE THIS TO YOUR LOGO -->
+<img src="E:\final webside\image\Logo.png " alt="Shop logo">
+
+<h2> Shree Krishna Electronics  </h2> 
+
+
+</div>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#services">Services</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+</nav>
+
+</header>
+
+
+<!-- HOME -->
+<section class="hero" id="home">
+
+<h1>SHREE KRISHNA ELECTRONICS</h1>
+
+<p> LED TV Display Panel • Home Audio System • Computer & Laptop  • CCTV Camara Sale,Service & Installation • Electronics chip Leaking Repair </p>
+
+<a href="#services" class="btn">View Services</a>
+
+
+<a href="https://wa.me/917003167425?text=Hello%20Shree%20Krishna%20Electronics" class="btn"target="_blank">
+📞7003167425
+</a>
+
+</section>
+
+
+<!-- 3D 12 IMAGE DISPLAY -->
+<section class="slider-section">
+
+<h2>All Type Electronics Goods Services Point (Audio-Video & CCTV )</h2>
+
+<div class="scene">
+
+<div class="carousel">
+
+<!-- 12 IMAGES -->
+
+<a href="#services" class="card">
+<img src="E:\final webside\image\3D image\LED TV SERVICE.webp">
+</a>
+
+<a href="#services" class="card">
+<img src="E:\final webside\image\3D image\AUDIO.jpg">
+</a>
+
+<a href="#services" class="card">
+<img src="E:\final webside\image\3D image\img cctv.jpg">
+</a>
+
+<a href="#services" class="card">
+<img src="E:\final webside\image\3D image\CCTV.jpg">
+</a>
+
+<a href="#services" class="card">
+<img src="E:\final webside\image\3D image\IT.png">
+</a>
+
+<a href="#services" class="card">
+<img src="E:\final webside\image\AUDIO.jpg">
+</a>
+
+<a href="#services" class="card">
+<img src="E:\final webside\image\3D image\finger machine.jpg">
+</a>
+
+<a href="#services" class="card">
+<img src="E:\final webside\image\3D image\SMART TV.png">
+</a>
+
+<a href="#services" class="card">
+<img src="E:\final webside\image\3D image\p 9.jpg">
+</a>
+
+<a href="#services" class="card">
+<img src="E:\final webside\image\3D image\-a5hgq.jpg">
+</a>
+
+<a href="#services" class="card">
+<img src="E:\final webside\image\Logo.png">
+</a>
+
+<a href="#services" class="card">
+<img src="E:\final webside\image\Logo.png">
+</a>
+
+
+</div>
+</div>
+
+</section>
+
+
+<!-- SERVICES -->
+<section class="services" id="services">
+
+<h2>Our Services</h2>
+
+<div class="service-grid">
+
+<!-- 1 -->
+<div class="service">
+<img src="E:\final webside\image\3D image\LED TV SERVICE.webp">
+
+<div class="service-content">
+<h4> All Breand LED Tv </h4>
+<p>LED TV display panel repairing , power board, Component Chip Leavel motherboard service.</p>
+<a class="btn" href="E:/webside%20new/index.html"target="blank">Service Details</a>
+</div>
+</div>
+
+
+<!-- 2 -->
+<div class="service">
+<img src="E:\final webside\image\3D image\img cctv.jpg">
+
+<div class="service-content">
+<h4> CCTV Camera</h4>
+<p> Camera Sale,Service & installation, DVR/NVR setup and maintenance.</p>
+<a class="btn" href="https://sites.google.com/view/wefix-enter"target="blank">Camera Service</a>
+</div>
+</div>
+
+
+<!-- 3 -->
+<div class="service">
+<img src="E:\final webside\image\AUDIO SYSTEM.jfif">
+
+<div class="service-content">
+<h4>Home Audio System</h4>
+<p>Audio amplifier, Speaker and HI-FI Home sound system repair.</p>
+<a class="btn" href="audio-service.html"target="blank">Audio Service</a>
+</div>
+</div>
+
+
+<!-- 4 -->
+<div class="service">
+<img src="E:\final webside\image\AUDIO.jpg">
+
+<div class="service-content">
+<h4> HI-FI 5.1 Audio Systems </h4>
+<p> 5.1 home theater installation,speaker assembly,and repair With services.</p>
+<a class="btn" href="installation.html"target="blank">Installation</a>
+</div>
+</div>
+
+<!-- 5 -->
+<div class="service">
+<img src="E:\final webside\image\chip-levelr.webp">
+
+<div class="service-content">
+<h4>PCB & Chip Level Repair</h4>
+<p>Replace failed ICs,MOSFETs,capacitors,resistors,processors,using professional rework stations.</p>
+<a class="btn" href="pcb-service.html"target="blank">PCB Service</a>
+</div>
+</div>
+
+
+<!-- 6 -->
+<div class="service">
+<img src="E:\webside new\image\New folder\All Photo\sound bar.jfif">
+
+<div class="service-content">
+<h4>Home Theatre</h4>
+<p>Home theatre repair, setup and installation service.</p>
+<a class="btn" href="home-theatre.html"target="blank">View Service</a>
+</div>
+</div>
+
+
+<!-- 7 -->
+<div class="service">
+<img src="E:\final webside\image\sound bar.jfif">
+
+<div class="service-content">
+<h4>Speaker Repair</h4>
+<p>Speaker, woofer and amplifier repair service.</p>
+<a class="btn" href="speaker-service.html"target="blank">Speaker Service</a>
+</div>
+</div>
+
+
+<!-- 8 -->
+<div class="service">
+<img src="E:\final webside\image\SMART TV.png">
+
+<div class="service-content">
+<h4>Smart LED TV Service</h4>
+<p>Smart TV software, hardware and connectivity service.</p>
+<a class="btn" href="smart-tv.html"target="blank">Smart TV Service</a>
+</div>
+</div>
+
+
+<!-- 9 -->
+<div class="service">
+<img src="E:\final webside\image\pcb repair.webp">
+
+<div class="service-content">
+<h4>Electronics Repair</h4>
+<p>General electronic equipment troubleshooting and repair.</p>
+<a class="btn" href="electronics-service.html"target="blank">Repair Service</a>
+</div>
+</div>
+
+
+<!-- 10 -->
+<div class="service">
+<img src="E:\final webside\image\IT.png">
+
+<div class="service-content">
+<h4>IT infrastructure </h4>
+<p>Hardware,Software,Networks,and deliver IT services and applications.</p>
+<a class="btn" href="https://sites.google.com/view/wefix-enter"target="blank">Book Installation</a>
+</div>
+</div>
+
+<!-- 11 -->
+<div class="service">
+<img src="E:\final webside\image\essl.jpg">
+
+<div class="service-content">
+<h4>Smart Attendance Management </h4>
+<p>Smart Ways to Track Employee Attendance.</p>
+<a class="btn" href="https://sites.google.com/view/wefix-enter/services/attendance?authuser=0"target="blank">Book Installation</a>
+</div>
+</div>
+
+<!-- 12 -->
+<div class="service">
+<img src="E:\final webside\image\network.jpg">
+
+<div class="service-content">
+<h4>Network Installation Service</h4>
+<p>Complete Network Infrastructure Solutions for Any offices.</p>
+<a class="btn" href="https://sites.google.com/view/wefix-enter/services/network?authuser=0"target="blank">Book Installation</a>
+
+</div>
+</div>
+</section>
+
+
+<!-- ABOUT -->
+<section class="about" id="about">
+
+<h2>About Us</h2>
+
+<p>
+Welcome to Shree Krishna Electronics. We provide professional electronics repair and installation, LED/LCD and Smart TV repair,TV power supply, backlight and motherboard repair and orginal mother board replacement,Home theatre and audio system companent chip leavel repair,CCTV camera sales,service and installation,Home/shop and office security systems,DVR and NVR setup,Mobile phone live camera viewing,Video recording and storage setup,CCTV camera repair and maintenance,Wiring, cable replacement and troubleshooting 
+and other electronic equipment.
+</p>
+
+</section>
+
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+
+<h2>Contact Us</h2>
+
+<p>📍 Kolkata, West Bengal Garden Reach </p>
+<div class="contact-grid">
+<!-- LEFT CONTACT: replace name and phone when ready -->
+<div class="contact-person">
+<h3>Audio / video,CCTV Camara,Home Automation System service</h3>
+<p>Shree Krishna Electronics</p>
+<p>📞 <a href="tel:">+91 7003167425</a></p>
+</div>
+<!-- RIGHT CONTACT: replace name and phone when ready -->
+<div class="contact-person">
+<h3> CCTV Camara Sale,service & Installtion</h3>
+<p>wifix wefix-enter</p>
+<p>📞 <a href="tel:">+91 9230500437 </a></p>
+</div>
+</div>
+
+<p>📞 Phone: +91 7003167425</p>
+
+<p>📧 Email: S.D.Electronics2@gmail.com</p>
+
+<a class="btn"href="https://wa.me/917003167425?text=Hello%20I%20need%20electronics%20service"target="blank">
+Chat on WhatsApp
+</a>
+
+
+</section>
+
+
+
+
+
+<!-- WHATSAPP FLOAT BUTTON -->
+<a class="whatsapp"
+href="https://wa.me/917003167425?text=Hello%20Shree%20Krishna%20Electronics"target="_blank">
+☎
+
+</a>
+
+
+<footer>
+
+© 2027 Shree Krishna Electronics | All Rights Reserved
+
+</footer>
+
+</body>
+</html>
+```
